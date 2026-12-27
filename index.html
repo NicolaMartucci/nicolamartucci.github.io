@@ -1,589 +1,81 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Siti Web Apricena, Foggia e Puglia | Nicola Martucci</title>
-<meta name="description" content="Creazione siti web ad Apricena, Foggia e in tutta la Puglia: siti vetrina WordPress su misura, con workflow assistiti dall'AI. Preventivo in pochi giorni.">
-<meta name="keywords" content="siti web Apricena, creazione siti web Foggia, siti web Puglia, siti vetrina WordPress, sviluppatore web Foggia, web designer Puglia">
-<meta name="author" content="Nicola Martucci">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="stile.css">
+<title>Siti web ad Apricena, Foggia e Molise | Nicola Martucci</title>
+<meta name="description" content="Realizzo siti web su misura ad Apricena, in provincia di Foggia e in Molise. Testi, design e SEO locale: parli direttamente con me, Nicola Martucci.">
 <link rel="canonical" href="https://nicolamartucci.com/">
-<link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=1600&q=68" fetchpriority="high">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2308080c'/%3E%3Ccircle cx='12' cy='12' r='5' fill='%2333e0e0'/%3E%3C/svg%3E">
-
-<!-- Open Graph -->
-<meta property="og:type" content="website">
-<meta property="og:title" content="Siti Web Apricena, Foggia e Puglia | Nicola Martucci">
-<meta property="og:description" content="Creazione siti web ad Apricena, Foggia e in tutta la Puglia: siti vetrina WordPress su misura, con workflow assistiti dall'AI.">
-<meta property="og:image" content="https://www.tuttoapricena.it/images/og/sezioni/home.webp">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:title" content="Siti web ad Apricena, Foggia e Molise | Nicola Martucci">
+<meta property="og:description" content="Realizzo siti web su misura ad Apricena, in provincia di Foggia e in Molise. Testi, design e SEO locale: parli direttamente con me, Nicola Martucci.">
 <meta property="og:url" content="https://nicolamartucci.com/">
+<meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:site_name" content="Nicola Martucci">
-
+<meta property="og:image" content="https://nicolamartucci.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Siti Web Apricena, Foggia e Puglia | Nicola Martucci">
-<meta name="twitter:description" content="Creazione siti web ad Apricena, Foggia e in tutta la Puglia, con workflow assistiti dall'AI.">
-<meta name="twitter:image" content="https://www.tuttoapricena.it/images/og/sezioni/home.webp">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": ["ProfessionalService", "LocalBusiness"],
-  "@id": "https://nicolamartucci.com/#business",
-  "name": "Nicola Martucci — Creazione Siti Web",
-  "alternateName": "Siti Web Apricena e Foggia",
-  "url": "https://nicolamartucci.com/",
-  "image": "https://www.tuttoapricena.it/images/og/sezioni/home.webp",
-  "priceRange": "€€",
-  "description": "Creazione di siti web e siti vetrina WordPress ad Apricena, Foggia e in tutta la Puglia, con workflow assistiti dall'AI.",
-  "areaServed": [
-    { "@type": "City", "name": "Apricena" },
-    { "@type": "City", "name": "Foggia" },
-    { "@type": "AdministrativeArea", "name": "Provincia di Foggia" },
-    { "@type": "State", "name": "Puglia" },
-    { "@type": "Country", "name": "Italia" }
-  ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Apricena",
-    "addressRegion": "FG",
-    "addressCountry": "IT"
-  },
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": 41.7897,
-    "longitude": 15.4327
-  },
-  "founder": {
-    "@type": "Person",
-    "name": "Nicola Martucci",
-    "jobTitle": "Web Developer & Designer"
-  },
-  "serviceType": ["Creazione siti web", "Sviluppo siti vetrina WordPress", "Workflow web assistiti da AI", "Consulenza SEO locale"],
-  "hasOfferCatalog": {
-    "@type": "OfferCatalog",
-    "name": "Servizi di creazione siti web",
-    "itemListElement": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Creazione siti web ad Apricena" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Creazione siti web a Foggia" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Creazione siti web in Puglia" } }
-    ]
-  }
-}
-</script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Realizzi siti web ad Apricena e in provincia di Foggia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sì, sono un web developer con sede ad Apricena (FG) e lavoro sia in presenza che da remoto con attività e professionisti di Foggia e provincia."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Crei siti web anche fuori dalla Puglia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sì, lavoro completamente da remoto e seguo clienti in tutta Italia, non solo in Puglia."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quanto tempo serve per la creazione di un sito web?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Dipende dal progetto, ma per un sito vetrina il preventivo e i tempi di realizzazione arrivano entro pochi giorni dal primo contatto."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Cosa include la creazione di un sito web con te?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Progetto e sviluppo del sito vetrina WordPress, testi e struttura pensati per la tua attività, SEO locale con schema.org e contenuti realizzati con l'aiuto dell'AI nel mio workflow, restando io a decidere ogni scelta."
-      }
-    }
-  ]
-}
-</script>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
-
-<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfessionalService", "@id": "https://nicolamartucci.com/#nicola", "name": "Nicola Martucci", "url": "https://nicolamartucci.com/", "email": "martucci.nicola87@gmail.com", "image": "https://nicolamartucci.com/og.jpg", "founder": {"@type": "Person", "name": "Nicola Martucci"}, "address": {"@type": "PostalAddress", "addressLocality": "Apricena", "postalCode": "71011", "addressRegion": "FG", "addressCountry": "IT"}, "areaServed": [{"@type": "City", "name": "Apricena"}, {"@type": "AdministrativeArea", "name": "Provincia di Foggia"}, {"@type": "AdministrativeArea", "name": "Molise"}], "knowsAbout": ["Siti web", "WordPress", "SEO locale"]}, {"@type": "WebPage", "url": "https://nicolamartucci.com/", "name": "Siti web ad Apricena, Foggia e Molise | Nicola Martucci", "inLanguage": "it-IT", "about": {"@id": "https://nicolamartucci.com/#nicola"}}]}</script>
 </head>
 <body>
+<header><div class="w"><a class="logo" href="#">Nicola Martucci</a><nav><a href="#servizi">Servizi</a><a href="#lavori">Lavori</a><a href="#metodo">Metodo</a><a href="chi-sono.html">Chi sono</a><a href="#faq">Domande</a></nav><a class="btn" href="#contatti">Scrivimi</a></div></header>
+<main>
+<div class="hero" id="hero"><canvas id="pv" aria-hidden="true"></canvas><div class="w"><h1>Lavori bene. Si deve vedere.</h1><div class="sotto"><p>Mi chiamo Nicola e faccio siti web ad Apricena, in provincia di Foggia e in Molise. Chi ti cerca online non ha ancora visto come lavori: ha davanti solo uno schermo. Io parto da lì.</p><a class="btn" href="#contatti">Raccontami cosa fai</a></div></div></div>
+<div class="nastro" aria-hidden="true"><div id="nt">Idea · Design · Codice · Visibilità · Idea · Design · Codice · Visibilità · Idea · Design</div></div>
+<section id="servizi"><div class="w"><h2>Cosa faccio per te</h2><div class="servizi">
+<div><img src="servizio-parole.svg" alt="Foglio di appunti con una matita" width="600" height="420" loading="lazy"><h3>Prima le parole</h3><p>Ti faccio domande semplici: chi entra da te, cosa ti chiede, perché torna. Nelle risposte di solito c’è già il testo del sito.</p></div>
+<div><img src="servizio-sito.svg" alt="Pagina web su computer e telefono" width="600" height="420" loading="lazy"><h3>Poi il sito</h3><p>Lo disegno intorno alla tua attività, con WordPress o con codice mio. Deve aprirsi in fretta, leggersi bene dal telefono e restare facile da aggiornare.</p></div>
+<div><img src="servizio-trovare.svg" alt="Mappa con un segnaposto e una ricerca" width="600" height="420" loading="lazy"><h3>Infine, farti trovare</h3><p>Un bel sito che nessuno trova serve a poco. Curo la parte che Google legge, perché chi cerca vicino a te possa arrivarci. E sistemo privacy e cookie.</p></div>
+</div></div></section>
 
-<header>
-  <nav class="wrap">
-    <a href="#top" class="logo"><span class="dot"></span>nicola.martucci</a>
-    <div class="navlinks" id="navlinks">
-      <a href="servizi.html">Servizi</a>
-      <a href="#processo">Metodo</a>
-      <a href="lavori.html">Lavori</a>
-      <a href="chi-sono.html">Chi sono</a>
-      <a href="#faq">FAQ</a>
-    </div>
-    <a href="#contatti" class="nav-cta">
-      <span class="cta-full">Parliamo del tuo sito</span>
-      <span class="cta-short">Contattami</span>
-    </a>
-    <button class="burger" id="burgerBtn" aria-label="Apri il menu" aria-expanded="false" aria-controls="navlinks">
-      <span></span><span></span><span></span>
-    </button>
-  </nav>
-</header>
+<section class="lavori" id="lavori"><div class="w"><h2>Siti che puoi visitare</h2>
+<a class="p" href="https://tuttoapricena.it"><figure><img src="https://www.tuttoapricena.it/images/og/sezioni/home.webp" alt="Anteprima di TuttoApricena.it" loading="lazy"></figure><h3>TuttoApricena.it</h3><p>Notizie, eventi e attività di Apricena in un posto solo. Il pannello per gestirlo l’ho scritto io, e si può installare sul telefono come un’app.</p></a>
+<a class="p" href="https://www.architettopotenza.it/"><figure><img src="https://www.architettopotenza.it/assets/img/contatti-studio.webp" alt="Planimetrie, casco da cantiere e modello 3D su una scrivania" loading="lazy"></figure><h3>ArchitettoPotenza</h3><p>Impresa edile e ufficio tecnico di Apricena: due anime in un sito, con opere, news e richieste di preventivo.</p></a>
+<a class="p" href="https://danonnapeppina.com"><figure><img src="https://www.danonnapeppina.com/img/benvenuto_main.webp" alt="Anteprima di Da Nonna Peppina" loading="lazy"></figure><h3>Da Nonna Peppina</h3><p>Il sito di un ristorante pugliese. Ho lavorato sui caratteri, sulla carta dei vini e su ciò che serve per farlo trovare.</p></a>
+</div></section>
 
-<main id="top">
+<section><div class="w"><h2>Dove lavoro</h2><p class="zone"><a href="siti-web-apricena.html">Siti web ad Apricena</a><a href="siti-web-foggia.html">Siti web in provincia di Foggia</a><a href="siti-web-molise.html">Siti web in Molise</a></p></div></section>
+<div class="banda" role="img" aria-label="Luce blu in un cavo di fibra ottica"></div>
+<section id="metodo"><div class="w"><h2>Come lavoro</h2><ol>
+<li><h3>Ascolto</h3><p>Mi racconti cosa fai e chi vorresti veder entrare.</p></li>
+<li><h3>Progetto</h3><p>Ti mostro struttura, testi e aspetto. Se non ti riconosci, si cambia.</p></li>
+<li><h3>Sviluppo</h3><p>Costruisco il sito. Mi aiuto anche con l’AI, ma decido io cosa resta.</p></li>
+<li><h3>Consegna</h3><p>Controllo, metto online e ti spiego come cambiare testi e foto.</p></li>
+</ol></div></section>
 
-  <!-- HERO -->
-  <section class="hero" id="hero">
-    <div class="hero-media" id="heroMedia">
-      <img src="https://images.unsplash.com/photo-1759661881353-5b9cc55e1cf4?auto=format&fit=crop&w=1600&q=68"
-           alt="Schermo con codice sorgente in un ambiente di lavoro scuro" loading="eager" fetchpriority="high">
-    </div>
-    <div class="hero-scrim"></div>
-    <div class="hero-inner wrap">
-      <div class="hero-grid">
-        <div>
-          <span class="eyebrow">Creazione siti web — Apricena, Foggia, Puglia</span>
-          <h1>Siti vetrina che <span class="accent">portano clienti</span>, costruiti insieme all’AI</h1>
-          <p class="lead">Progetto e sviluppo siti vetrina WordPress per attività e professionisti. Uso l’intelligenza artificiale nel mio workflow per lavorare più in fretta e più a fondo — non per fare siti tutti uguali. Solo vetrine che convincono chi le legge a scriverti.</p>
-          <div class="hero-ctas">
-            <a href="#contatti" class="btn-primary">Richiedi un preventivo →</a>
-            <a href="#lavori" class="btn-secondary">Guarda i lavori</a>
-          </div>
-        </div>
+<section id="faq"><div class="w due"><div><h2>Chi sono</h2><p>Sono Nicola Martucci. Quando mi scrivi rispondo io, e il sito lo faccio io. Se sei in zona ci si può vedere, altrimenti lavoriamo a distanza.</p><p style="margin-top:24px"><a class="btn" href="chi-sono.html">Conoscimi meglio</a></p></div><div>
+<details><summary>Quanto tempo serve?</summary><p>Dipende dal progetto. Preventivo e tempi arrivano entro pochi giorni dal primo contatto.</p></details>
+<details><summary>Lavori fuori dalla Puglia?</summary><p>Sì, seguo da remoto clienti in tutta Italia.</p></details>
+<details><summary>Potrò aggiornare il sito da solo?</summary><p>Sì, alla consegna ricevi le indicazioni per modificare testi e immagini.</p></details>
+</div></div></section>
 
-        <div class="terminal" role="img" aria-label="Terminale che mostra il processo di costruzione di un sito">
-          <div class="term-bar">
-            <span></span><span></span><span></span>
-            <span class="term-title">build.sh — nicolamartucci.com</span>
-          </div>
-          <div class="term-body" id="termBody"></div>
-        </div>
-      </div>
-    </div>
-    <div class="scroll-cue"><span>Scorri</span><span class="line"></span></div>
-  </section>
-
-  <!-- SERVIZI -->
-  <section id="servizi">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Cosa faccio</span>
-        <h2>Due cose, fatte bene</h2>
-        <p>Niente cataloghi infiniti di servizi. Mi concentro su ciò che serve davvero a un’attività per farsi trovare e scegliere online.</p>
-      </div>
-      <div class="services">
-        <div class="service-card">
-          <svg class="service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><circle cx="6.5" cy="6.5" r="0.6" fill="currentColor"/><circle cx="9" cy="6.5" r="0.6" fill="currentColor"/></svg>
-          <h3>Creazione siti web WordPress</h3>
-          <p>Un sito su misura, facile da aggiornare da solo. Testi, immagini e struttura pensati per raccontare la tua attività e far arrivare le richieste giuste, non solo visite.</p>
-        </div>
-        <div class="service-card">
-          <svg class="service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l1.7 4.9L19 8.3l-4.4 3 1.6 5-4.2-3.1L7.8 16l1.6-5L5 8.3l5.3-1.4L12 2z"/></svg>
-          <h3>Workflow assistiti dall’AI</h3>
-          <p>Uso l’AI per accelerare ricerca, contenuti e iterazioni di design — restando io a decidere ogni scelta. Il risultato: tempi più brevi, senza un sito che sembra uscito da un template.</p>
-        </div>
-        <div class="service-card">
-          <svg class="service-icon" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
-          <h3>SEO locale</h3>
-          <p>Struttura, schema.org e contenuti impostati per farti trovare da chi cerca la tua attività nella tua zona — da Apricena e Foggia a tutta la Puglia.</p>
-        </div>
-      </div>
-      <a href="servizi.html" class="project-link">Scopri tutti i servizi →</a>
-    </div>
-  </section>
-
-  <!-- BAND 1 -->
-  <div class="parallax-band" data-speed="0.25">
-    <div class="band-media">
-      <img src="https://images.unsplash.com/photo-1754039984985-ef607d80113a?auto=format&fit=crop&w=1400&q=65" alt="Schermo con codice illuminato da luci neon" loading="lazy">
-    </div>
-    <div class="band-overlay"></div>
-    <div class="band-content wrap">
-      <div class="band-text">
-        <span class="band-kicker">Il metodo</span>
-        <p class="band-line">Il codice è solo lo strumento. Quello che conta è quante persone, guardando il sito, capiscono subito cosa fai — e ti scrivono.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- PROCESSO -->
-  <section id="processo">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Come lavoro</span>
-        <h2>Un percorso chiaro, dall’inizio alla consegna</h2>
-        <p>Sai sempre a che punto siamo: niente rimpalli, niente attese senza risposta.</p>
-      </div>
-      <div class="process">
-        <div class="process-step">
-          <div class="step-num">01</div>
-          <h3>Ascolto</h3>
-          <p>Capiamo insieme chi deve contattarti e cosa deve leggere o vedere prima di farlo.</p>
-        </div>
-        <div class="process-step">
-          <div class="step-num">02</div>
-          <h3>Progetto</h3>
-          <p>Struttura, testi guida e direzione visiva, condivisi prima di scrivere una riga di codice.</p>
-        </div>
-        <div class="process-step">
-          <div class="step-num">03</div>
-          <h3>Sviluppo</h3>
-          <p>Costruisco il sito su WordPress, con l’AI come strumento di lavoro, non come pilota automatico.</p>
-        </div>
-        <div class="process-step">
-          <div class="step-num">04</div>
-          <h3>Consegna</h3>
-          <p>Sito online, verificato e ottimizzato, con le indicazioni per aggiornarlo da solo quando vuoi.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- BAND 2 -->
-  <div class="parallax-band" data-speed="0.3">
-    <div class="band-media">
-      <img src="https://images.unsplash.com/photo-1606814540563-5c02d62fd409?auto=format&fit=crop&w=1400&q=65" alt="Cavo in fibra ottica attraversato da luce blu" loading="lazy">
-    </div>
-    <div class="band-overlay"></div>
-    <div class="band-content wrap">
-      <div class="band-text">
-        <span class="band-kicker">Dove lavoro</span>
-        <p class="band-line">Da Apricena, in Puglia, per clienti in tutta Italia.<br>Da remoto, ma sempre raggiungibile.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- PORTFOLIO -->
-  <section id="lavori">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Lavori</span>
-        <h2>Progetti che curo davvero</h2>
-        <p>Non demo, non template mostrati una volta e abbandonati: siti che seguo e aggiorno nel tempo.</p>
-      </div>
-      <div class="portfolio-list">
-
-        <div class="project">
-          <div class="project-visual">
-            <img src="https://www.tuttoapricena.it/images/og/sezioni/home.webp" alt="Anteprima del sito TuttoApricena.it" loading="lazy">
-          </div>
-          <div>
-            <span class="project-tag">Portale locale</span>
-            <h3>TuttoApricena.it</h3>
-            <p>Portale di informazione locale per Apricena, con un CMS PHP scritto su misura: editor di testo integrato, gestione eventi e attività commerciali, PWA dedicata e punteggio Lighthouse 100/100.</p>
-            <div class="project-meta">
-              <span class="chip">CMS PHP custom</span>
-              <span class="chip">PWA</span>
-              <span class="chip">SEO locale</span>
-            </div>
-            <a href="https://tuttoapricena.it" target="_blank" rel="noopener" class="project-link">Visita il sito →</a>
-          </div>
-        </div>
-
-        <div class="project">
-          <div>
-            <span class="project-tag">Ristorazione</span>
-            <h3>Da Nonna Peppina</h3>
-            <p>Sito per un ristorante pugliese: design curato nei dettagli, dalle card dei vini alla tipografia, con un lavoro di SEO tecnica per allineare autorità e contenuti tra dominio .it e .com.</p>
-            <div class="project-meta">
-              <span class="chip">WordPress</span>
-              <span class="chip">SEO tecnica</span>
-              <span class="chip">Brand identity</span>
-            </div>
-            <a href="https://danonnapeppina.com" target="_blank" rel="noopener" class="project-link">Visita il sito →</a>
-          </div>
-          <div class="project-visual">
-            <img src="https://www.danonnapeppina.com/img/benvenuto_main.webp" alt="Anteprima del sito Da Nonna Peppina" loading="lazy">
-          </div>
-        </div>
-
-      </div>
-      <a href="lavori.html" class="project-link" style="display:inline-block; margin-top:8px;">Vedi tutti i case study →</a>
-    </div>
-  </section>
-
-  <!-- CHI SONO -->
-  <section id="chi-sono">
-    <div class="wrap about">
-      <div class="portrait">
-        <img src="https://images.unsplash.com/photo-1754548930550-be9fa88874f4?auto=format&fit=crop&w=900&q=70" alt="Postazione di lavoro con più schermi e codice sorgente" loading="lazy">
-        <div class="portrait-caption">// il mio spazio di lavoro</div>
-      </div>
-      <div class="about-copy">
-        <span class="kicker">Chi sono</span>
-        <h2 style="font-size: clamp(1.6rem,3vw,2.1rem); font-weight:600; margin-bottom:20px; letter-spacing:-0.015em;">Lavoro da Apricena, per clienti in tutta Italia</h2>
-        <p>Sono <strong>Nicola Martucci</strong>, sviluppatore e designer web freelance. Vivo e lavoro ad Apricena, in provincia di Foggia, e collaboro da remoto con attività e professionisti in tutta Italia.</p>
-        <p>Mi interessano le immagini che raccontano qualcosa di vero — contrasto netto, taglio da reportage — e porto la stessa attenzione nella scelta di ogni font, ogni icona, ogni dettaglio dei siti che costruisco. Niente estetiche generiche o riconoscibili come “fatte con l’AI”: l’intelligenza artificiale è uno strumento nel mio flusso di lavoro, non l’autrice del risultato finale.</p>
-        <div class="locale-strip">
-          <span><span class="dot2"></span>Apricena (FG)</span>
-          <span><span class="dot2"></span>Puglia</span>
-          <span><span class="dot2"></span>Lavoro da remoto, in tutta Italia</span>
-        </div>
-        <a href="chi-sono.html" class="project-link" style="display:inline-block; margin-top:18px;">La mia storia completa →</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section id="faq">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="kicker">Domande frequenti</span>
-        <h2>Prima di scrivermi</h2>
-        <p>Le domande che mi fanno più spesso su dove lavoro e come si svolge la creazione di un sito web.</p>
-      </div>
-      <div class="faq-list">
-        <div class="faq-item">
-          <h3>Realizzi siti web ad Apricena e in provincia di Foggia?</h3>
-          <p>Sì, sono un web developer con sede ad Apricena (FG) e lavoro sia in presenza che da remoto con attività e professionisti di Foggia e provincia.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Crei siti web anche fuori dalla Puglia?</h3>
-          <p>Sì, lavoro completamente da remoto e seguo clienti in tutta Italia, non solo in Puglia.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Quanto tempo serve per la creazione di un sito web?</h3>
-          <p>Dipende dal progetto, ma per un sito vetrina il preventivo e i tempi di realizzazione arrivano entro pochi giorni dal primo contatto.</p>
-        </div>
-        <div class="faq-item">
-          <h3>Cosa include la creazione di un sito web con te?</h3>
-          <p>Progetto e sviluppo del sito vetrina WordPress, testi e struttura pensati per la tua attività, SEO locale con schema.org e contenuti realizzati con l’aiuto dell’AI nel mio workflow, restando io a decidere ogni scelta.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTATTI -->
-  <section id="contatti">
-    <div class="wrap">
-      <div class="contact-panel">
-        <div>
-          <span class="kicker">Contatti</span>
-          <h2>Raccontami il tuo progetto</h2>
-          <p class="lead-note">Rispondo personalmente a ogni richiesta. Descrivimi la tua attività e cosa deve fare il sito: preventivo e tempi arrivano entro pochi giorni.</p>
-          <div class="contact-fact"><strong>Sede</strong> Apricena (FG), Puglia</div>
-          <div class="contact-fact"><strong>Modalità</strong> Da remoto, in tutta Italia</div>
-          <div class="contact-fact"><strong>Email</strong> <a href="mailto:martucci.nicola87@gmail.com" style="color:var(--cyan);">martucci.nicola87@gmail.com</a></div>
-        </div>
-        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
-          <input type="hidden" name="access_key" value="df424aca-fc36-499c-a01e-65804769de40">
-          <input type="hidden" name="subject" value="Nuova richiesta dal sito nicolamartucci.com">
-          <input type="hidden" name="from_name" value="nicolamartucci.com">
-          <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-          <div class="field">
-            <label for="nome">Nome</label>
-            <input id="nome" name="nome" type="text" placeholder="Come ti chiami" required>
-          </div>
-          <div class="field">
-            <label for="email">Email</label>
-            <input id="email" name="email" type="email" placeholder="La tua email" required>
-          </div>
-          <div class="field">
-            <label for="messaggio">Il tuo progetto</label>
-            <textarea id="messaggio" name="messaggio" placeholder="Che attività hai e cosa deve fare il sito" required></textarea>
-          </div>
-          <div class="submit-row">
-            <button type="submit" class="btn-primary" id="contactSubmitBtn">Invia richiesta</button>
-            <span class="form-note">Nessuno spam, solo una risposta vera.</span>
-          </div>
-          <p id="contactFormMsg" role="status" aria-live="polite" style="font-size:14px; margin-top:14px; display:none;"></p>
-          <p style="color:var(--text-dimmer); font-size:13px; margin-top:14px;">Se il form non dovesse funzionare, scrivimi direttamente a <a href="mailto:martucci.nicola87@gmail.com" style="color:var(--cyan);">martucci.nicola87@gmail.com</a>.</p>
-        </form>
-      </div>
-    </div>
-  </section>
-
+<section id="contatti"><div class="w due"><div><h2>Parlami della tua attività</h2><p>Scrivi a <a href="mailto:martucci.nicola87@gmail.com">martucci.nicola87@gmail.com</a> oppure usa il modulo. Bastano due righe, anche scritte di fretta.</p></div>
+<form id="f"><label>Nome<input name="n" required autocomplete="name"></label><label>Email<input name="e" type="email" required autocomplete="email"></label><label>Di cosa ti occupi e cosa ti serve?<textarea name="m" rows="5" required></textarea></label><button class="btn">Prepara l’email</button></form>
+</div></section>
 </main>
-
-<footer>
-  <div class="wrap footer-row">
-    <span>© <span id="year"></span> Nicola Martucci — Apricena, Puglia</span>
-    <span style="display:flex; gap:18px; flex-wrap:wrap;">
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="cookie-policy.html">Cookie Policy</a>
-      <a href="#top">Torna su ↑</a>
-    </span>
-  </div>
-</footer>
-
-<!-- COOKIE BANNER -->
-<div id="cookieBanner" role="dialog" aria-live="polite" aria-label="Informativa cookie">
-  <p>Questo sito utilizza cookie tecnici necessari al funzionamento e, tramite Google Fonts, un servizio esterno che può comportare la trasmissione del tuo indirizzo IP a Google. Non usiamo cookie di profilazione o marketing. Per saperne di più leggi la <a href="cookie-policy.html">Cookie Policy</a> e la <a href="privacy.html">Privacy Policy</a>.</p>
-  <div class="cookie-actions">
-    <button type="button" class="btn-cookie-accept" id="cookieAccept">Accetta e continua</button>
-    <button type="button" class="btn-cookie-reject" id="cookieReject">Solo cookie necessari</button>
-  </div>
-</div>
-
+<footer><div class="w"><p class="zone"><a href="siti-web-apricena.html">Siti web ad Apricena</a><a href="siti-web-foggia.html">Siti web in provincia di Foggia</a><a href="siti-web-molise.html">Siti web in Molise</a></p>© <span id="y"></span> Nicola Martucci, Apricena (FG). <a href="privacy.html">Privacy Policy</a>, <a href="cookie-policy.html">Cookie Policy</a>, <a href="chi-sono.html">Chi sono</a></div></footer>
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  // Menu mobile: apri/chiudi e chiudi al click su un link o fuori dal menu
-  const burgerBtn = document.getElementById('burgerBtn');
-  const navlinks = document.getElementById('navlinks');
-  function closeMenu(){
-    navlinks.classList.remove('open');
-    burgerBtn.setAttribute('aria-expanded', 'false');
-  }
-  burgerBtn.addEventListener('click', () => {
-    const isOpen = navlinks.classList.toggle('open');
-    burgerBtn.setAttribute('aria-expanded', String(isOpen));
-  });
-  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  document.addEventListener('click', (e) => {
-    if (!navlinks.contains(e.target) && !burgerBtn.contains(e.target)) closeMenu();
-  });
-
-  // Parallax: sposta gli strati fotografici in base allo scroll
-  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (!reduceMotion) {
-    const heroMedia = document.getElementById('heroMedia');
-    const bands = Array.from(document.querySelectorAll('.parallax-band')).map(band => ({
-      el: band,
-      media: band.querySelector('.band-media'),
-      speed: parseFloat(band.dataset.speed) || 0.25
-    }));
-
-    let ticking = false;
-    function updateParallax(){
-      const vh = window.innerHeight;
-
-      // Fase di lettura: leggo tutte le posizioni prima di scrivere qualsiasi stile
-      const heroRect = heroMedia ? heroMedia.parentElement.getBoundingClientRect() : null;
-      const bandRects = bands.map(b => b.el.getBoundingClientRect());
-
-      // Fase di scrittura: applico tutte le trasformazioni in un unico passaggio
-      if (heroMedia && heroRect) {
-        const offset = heroRect.top * 0.35;
-        heroMedia.style.transform = `translateY(${offset}px)`;
-      }
-
-      bands.forEach((b, i) => {
-        const rect = bandRects[i];
-        if (rect.bottom > 0 && rect.top < vh) {
-          const centerOffset = (rect.top + rect.height / 2) - vh / 2;
-          b.media.style.transform = `translateY(${centerOffset * b.speed * -0.4}px)`;
-        }
-      });
-
-      ticking = false;
-    }
-
-    window.addEventListener('scroll', () => {
-      if (!ticking) {
-        requestAnimationFrame(updateParallax);
-        ticking = true;
-      }
-    }, { passive: true });
-
-    window.addEventListener('resize', updateParallax);
-    updateParallax();
-  }
-
-  const lines = [
-    { html: '<span class="term-prompt">$</span> npx skills add ui-ux-pro-max', delay: 0 },
-    { html: '<span class="term-comment">→ analizzo il brief del cliente...</span>', delay: 500 },
-    { html: '<span class="term-ok">✓</span> palette, tipografia e layout definiti', delay: 900 },
-    { html: '<span class="term-prompt">$</span> build --sito vetrina --workflow ai', delay: 1500 },
-    { html: '<span class="term-accent">→ struttura pagina generata</span>', delay: 2000 },
-    { html: '<span class="term-accent">→ contenuti scritti da zero, non generici</span>', delay: 2400 },
-    { html: '<span class="term-ok">✓</span> Lighthouse 100/100', delay: 2900 },
-    { html: '<span class="term-ok">✓</span> SEO locale configurata', delay: 3300 },
-    { html: '<span class="term-prompt">$</span> deploy --pronto-per-i-clienti<span class="cursor"></span>', delay: 3800 }
-  ];
-
-  const container = document.getElementById('termBody');
-  lines.forEach(line => {
-    const div = document.createElement('div');
-    div.className = 'term-line';
-    div.innerHTML = line.html;
-    div.style.animationDelay = line.delay + 'ms';
-    container.appendChild(div);
-  });
-
-  // Invio form di contatto tramite Web3Forms (fetch, senza redirect di pagina)
-  (function(){
-    const form = document.getElementById('contactForm');
-    const msg = document.getElementById('contactFormMsg');
-    const btn = document.getElementById('contactSubmitBtn');
-    if (!form) return;
-
-    form.addEventListener('submit', async function(e){
-      e.preventDefault();
-
-      const originalBtnText = btn.textContent;
-      btn.disabled = true;
-      btn.textContent = 'Invio in corso…';
-      msg.style.display = 'none';
-
-      try {
-        const formData = new FormData(form);
-        const response = await fetch(form.action, {
-          method: 'POST',
-          headers: { 'Accept': 'application/json' },
-          body: formData
-        });
-        const result = await response.json();
-
-        if (response.status === 200 && result.success) {
-          msg.textContent = 'Messaggio inviato! Ti risponderò il prima possibile.';
-          msg.style.color = 'var(--cyan)';
-          msg.style.display = 'block';
-          form.reset();
-        } else {
-          throw new Error(result.message || 'Invio non riuscito');
-        }
-      } catch (err) {
-        msg.textContent = 'Non sono riuscito a inviare il messaggio. Scrivimi pure direttamente a martucci.nicola87@gmail.com.';
-        msg.style.color = '#e05555';
-        msg.style.display = 'block';
-      } finally {
-        btn.disabled = false;
-        btn.textContent = originalBtnText;
-      }
-    });
-  })();
-
-  // Cookie banner
-  (function(){
-    const banner = document.getElementById('cookieBanner');
-    const acceptBtn = document.getElementById('cookieAccept');
-    const rejectBtn = document.getElementById('cookieReject');
-    const consent = localStorage.getItem('cookieConsent');
-
-    if (!consent) {
-      setTimeout(() => banner.classList.add('show'), 600);
-    }
-
-    function hideBanner(){
-      banner.classList.remove('show');
-    }
-
-    acceptBtn.addEventListener('click', () => {
-      localStorage.setItem('cookieConsent', 'accepted');
-      hideBanner();
-    });
-
-    rejectBtn.addEventListener('click', () => {
-      localStorage.setItem('cookieConsent', 'necessary-only');
-      hideBanner();
-    });
-  })();
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)hero.onpointermove=e=>{const r=hero.getBoundingClientRect();hero.style.setProperty("--x",e.clientX-r.left+"px");hero.style.setProperty("--y",e.clientY-r.top+"px")};
+f.onsubmit=e=>{e.preventDefault();const d=new FormData(f);location.href="mailto:martucci.nicola87@gmail.com?subject="+encodeURIComponent("Nuovo progetto da "+d.get("n"))+"&body="+encodeURIComponent(d.get("m")+"\n\n"+d.get("n")+"\n"+d.get("e"))};
+y.textContent=new Date().getFullYear();
 </script>
-
+<script>
+(()=>{const still=matchMedia("(prefers-reduced-motion:reduce)").matches,g=pv.getContext("2d"),words=["IDEA","FORMA","SITO"];
+let W,H,P=[],k=0,mx=-999,my=-999,on=true;
+function shape(){const o=document.createElement("canvas");o.width=W;o.height=H;const c=o.getContext("2d");c.font="900 100px BS,Impact";const s=Math.min(100*W*.9/c.measureText(words[k]).width,H*.95);c.font="900 "+s+"px BS,Impact";c.textAlign="center";c.textBaseline="middle";c.fillText(words[k],W/2,H/2);
+const d=c.getImageData(0,0,W,H).data,st=W<600?4:6,t=[];for(let y=0;y<H;y+=st)for(let x=0;x<W;x+=st)if(d[(y*W+x)*4+3]>128)t.push([x,y]);
+t.sort(()=>Math.random()-.5);while(P.length<t.length)P.push({x:Math.random()*W,y:Math.random()*H,vx:0,vy:0});P.length=t.length;P.forEach((p,i)=>{p.tx=t[i][0];p.ty=t[i][1];if(still){p.x=p.tx;p.y=p.ty}})}
+function size(){W=pv.width=pv.clientWidth;H=pv.height=pv.clientHeight;shape()}
+function draw(){if(on){g.clearRect(0,0,W,H);for(const p of P){const dx=p.x-mx,dy=p.y-my,q=dx*dx+dy*dy;if(q<12000){const f=(12000-q)/12000*5/(Math.sqrt(q)||1);p.vx+=dx*f;p.vy+=dy*f}
+p.vx=(p.vx+(p.tx-p.x)*.015)*.86;p.vy=(p.vy+(p.ty-p.y)*.015)*.86;p.x+=p.vx;p.y+=p.vy;g.fillStyle=Math.abs(p.vx)+Math.abs(p.vy)>2?"#ff6a1f":"#ffd27a";g.fillRect(p.x,p.y,2.6,2.6)}}if(!still)requestAnimationFrame(draw)}
+document.fonts.load("900 100px BS").finally(()=>{size();draw();if(!still)setInterval(()=>{if(on){k=(k+1)%3;shape()}},3400)});
+addEventListener("resize",()=>{size();if(still)draw()});
+pv.onpointermove=e=>{const r=pv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top};pv.onpointerleave=()=>mx=my=-999;
+new IntersectionObserver(e=>on=e[0].isIntersecting).observe(pv);
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add("vis")),{threshold:.2});
+document.querySelectorAll(".p").forEach(a=>{io.observe(a);const f=a.querySelector("figure");if(!still){f.onpointermove=e=>{const r=f.getBoundingClientRect();f.style.transform=`perspective(1200px) rotateY(${((e.clientX-r.left)/r.width-.5)*7}deg) rotateX(${(.5-(e.clientY-r.top)/r.height)*7}deg)`};f.onpointerleave=()=>f.style.transform=""}});
+if(!still)addEventListener("scroll",()=>nt.style.transform=`translateX(${-(scrollY*.35)%600}px)`,{passive:true})})();
+</script>
 </body>
 </html>
