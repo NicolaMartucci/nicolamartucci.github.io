@@ -59,3 +59,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:9;opac
 .pagina.loc h1{font-size:clamp(3rem,8vw,7rem)}.zone a{display:inline-block;margin:0 24px 12px 0;color:var(--o)}
 .servizi div{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr;gap:16px 48px}.servizi img{grid-column:2;grid-row:1/3;width:100%;height:auto;align-self:center;border-radius:16px}.servizi h3,.servizi div p{grid-column:1}
 @media(max-width:860px){.servizi div{grid-template-columns:1fr;grid-template-rows:auto;position:static}.servizi img{grid-column:1;grid-row:auto}}
+.p h3{overflow-wrap:anywhere}
+@media(max-width:420px){.p h3{font-size:11vw}}
+@media(max-width:860px){header .w{flex-wrap:wrap}nav{display:flex;order:3;width:100%;justify-content:space-between;gap:8px;font-size:.95rem}.pagina{padding-top:200px}}
+.hero h1{line-height:.98}
